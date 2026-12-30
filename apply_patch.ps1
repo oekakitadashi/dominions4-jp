@@ -133,7 +133,7 @@ function Invoke-PatchFile($targetPath, $patch, $label) {
 # ---------------- メイン処理 ----------------
 Write-Host ''
 Write-Host '============================================================'
-Write-Host '  Dominions 4 日本語化パッチ インストーラ (v1.0)'
+Write-Host '  Dominions 4 日本語化パッチ インストーラ (v1.1)'
 Write-Host '  対応バージョン: Steam Windows版 Dominions 4 v4.35'
 Write-Host '============================================================'
 Write-Host ''

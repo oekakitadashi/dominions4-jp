@@ -68,7 +68,7 @@ function Restore-File($targetPath, $label) {
 # ---------------- メイン処理 ----------------
 Write-Host ''
 Write-Host '============================================================'
-Write-Host '  Dominions 4 日本語化パッチ アンインストーラ (v1.0)'
+Write-Host '  Dominions 4 日本語化パッチ アンインストーラ (v1.1)'
 Write-Host '============================================================'
 Write-Host ''
 
